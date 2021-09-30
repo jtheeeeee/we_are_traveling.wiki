@@ -5,13 +5,6 @@
 ### ✈️ 소개
 위링(we-ling)은 **여행**을 기반으로한 **정보 공유 및 커뮤니티 기능**을 가지고 있습니다.
 **We are traveling**의 약자이며 여행자들을 대상으로 서비스를 제공합니다.  
- 
-***
- 
-  
-  
-
-burninghering edited this page on September 30_1 revisions  
 
 
 

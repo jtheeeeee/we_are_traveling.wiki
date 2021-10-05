@@ -4,7 +4,7 @@
 * 스크랩 POST /api/scrap {‘userid’:’userid’, ‘content_id’:’content_id’} {‘scrap’:’Boolean’} 
 * 댓글 POST /api/comment {‘userid’:’userid’, ‘content_id’:’content_id’, ‘comment’:’comment’} 저장된내용
 
-***
+
 
 # 📌 와이어프레임
 ## ✔️로그인

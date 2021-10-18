@@ -40,3 +40,5 @@
 - 깔끔한 main 화면 만들어 적용 </br>
 - Main page 를 따로 만들어 로그인을 하고 게시글이 있는 page로 넘어가는 화면 만들기</br>
 - 전체적인 UI분위기를 바꿔보기, 현재 분위기와는 다른 고급진 페이지 구성화면 만들기</br>
+![image](https://user-images.githubusercontent.com/37091602/137742441-55ce07a0-9b5e-420d-a7b6-a5ecba193025.png)
+![image](https://user-images.githubusercontent.com/37091602/137742515-2972cf76-b598-410b-99b0-d4e2b569e4f8.png)

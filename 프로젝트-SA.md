@@ -18,5 +18,5 @@
 <img width="960" alt="2" src="https://user-images.githubusercontent.com/37091602/135975783-e5d19ddd-07e2-42cd-816e-2bf442b9a1ea.png">
 
 
-## ✔️상세페이지 전부 -> 댓글, 좋아요
+## 5.상세페이지 전부 -> 댓글, 좋아요
 ![1](https://user-images.githubusercontent.com/37091602/135975469-b02595fd-cbf2-4b34-a6ed-c0ede97db08f.png)

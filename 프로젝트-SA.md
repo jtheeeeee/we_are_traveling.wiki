@@ -6,15 +6,15 @@
 * 댓글 POST /api/comment {‘userid’:’userid’, ‘content_id’:’content_id’, ‘comment’:’comment’} 저장된내용
 
 ## 📌 와이어프레임
-## ✔️로그인
+## 1.로그인
 ![KakaoTalk_20211005_155205327](https://user-images.githubusercontent.com/37091602/135975858-324a2903-7b2b-44de-89a5-69982d0f8de6.jpg)
-## ✔️회원가입
+## 2.회원가입
 ![KakaoTalk_20211005_155209793](https://user-images.githubusercontent.com/37091602/135976194-4a8514c7-5978-4d2f-b587-b748acea51bf.jpg)
-## ✔️프로필 이미지 & 닉네임 입력
+## 3.프로필 이미지 & 닉네임 입력
 ![KakaoTalk_20211005_155214497](https://user-images.githubusercontent.com/37091602/135976218-ccaae479-e58b-491c-8afd-d1e23445f6d3.jpg)
 
 
-## ✔️메인 페이지 구성 -> 좋아요 수로 슬라이드 만들기
+## 4.메인 페이지 구성 -> 좋아요 수로 슬라이드 만들기
 <img width="960" alt="2" src="https://user-images.githubusercontent.com/37091602/135975783-e5d19ddd-07e2-42cd-816e-2bf442b9a1ea.png">
 
 

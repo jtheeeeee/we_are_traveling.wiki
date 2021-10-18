@@ -1,4 +1,4 @@
-#2차 프로젝트 SA
+# 🔥2차 프로젝트 SA
 ## 📌 API
 * 로그인 POST /api/login {‘id’:’id’, ‘password’:’password’} url 리다이렉트(main)
 * 좋아요 POST /api/like {‘userid’:’userid’, ‘content_id’:’content_id’} {‘like’:’Boolean’} 

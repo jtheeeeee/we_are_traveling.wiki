@@ -16,3 +16,8 @@
 
 여행 장소의 구체적인 주소를 검색할 수 있는 기능을 제공합니다.  <br/>
 ***
+### 📌상세 페이지의 comment 기능 - 2️⃣</br>
+- 개요 : JWT 토큰을 활용한 comment 기능의 CRUD API 개발<br/>
+1. comment 저장 API : 작성자의 아이디, 프로필, 작성내용 저장<br/>
+2. comment 수정 및 삭제 API : 로그인 후, 본인이 작성한 댓글만 수정, 삭제 가능<br/>
+3. comment 조회 API : 해당 게시글에 저장된 모든 comment 조회<br/>
